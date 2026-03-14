@@ -1,12 +1,10 @@
 .pytest_cache/
 __pycache__/
-.vscode/
 venv/
 env/
 .pytest_cache/
 
 dbc.sqlite3
-.env
 *.pyc
 __pycache__
 *.swp
@@ -21,3 +19,5 @@ hameau-backend-template.code-workspace
 
 
 
+config.bat
+node_modules
